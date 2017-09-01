@@ -1,0 +1,1 @@
+i seperate item data to 2 parts: item database (item name, attributes ...0) and user item data(number of item, item upgrade level ...)
